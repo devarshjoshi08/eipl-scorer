@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 432">
+<g transform="translate(216 200)">
+<circle r="92" fill="#d9363e"/>
+<path d="M-64 -66 Q0 0 -64 66" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="12 9"/>
+<path d="M64 -66 Q0 0 64 66" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="12 9"/>
+</g>
+<text x="216" y="338" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="40" fill="#fff" text-anchor="middle" letter-spacing="3">EiPL</text>
+</svg>
